@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-16",
-        "ticker": "SMCI",
-        "price_at_pick": 31.63
-    },
-    {
         "date": "2026-10-19",
         "ticker": "SMCI",
         "price_at_pick": 32.1
@@ -148,5 +143,10 @@
         "date": "2026-12-02",
         "ticker": "SMCI",
         "price_at_pick": 24.975
+    },
+    {
+        "date": "2026-12-03",
+        "ticker": "AAPL",
+        "price_at_pick": 345.91
     }
 ]

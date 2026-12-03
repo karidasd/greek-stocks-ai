@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-16",
-        "ticker": "VIO.AT",
-        "price_at_pick": 15.52
-    },
-    {
         "date": "2026-10-19",
         "ticker": "VIO.AT",
         "price_at_pick": NaN
@@ -148,5 +143,10 @@
         "date": "2026-12-02",
         "ticker": "VIO.AT",
         "price_at_pick": 14.58
+    },
+    {
+        "date": "2026-12-03",
+        "ticker": "MOH.AT",
+        "price_at_pick": 59.15
     }
 ]

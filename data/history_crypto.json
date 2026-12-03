@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-16",
-        "ticker": "DOGE-USD",
-        "price_at_pick": 0.08
-    },
-    {
         "date": "2026-10-19",
         "ticker": "DOGE-USD",
         "price_at_pick": 0.079
@@ -148,5 +143,10 @@
         "date": "2026-12-02",
         "ticker": "NEAR-USD",
         "price_at_pick": 3.091
+    },
+    {
+        "date": "2026-12-03",
+        "ticker": "BNB-USD",
+        "price_at_pick": 509.91
     }
 ]
