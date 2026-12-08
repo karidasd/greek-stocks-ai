@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-20",
-        "ticker": "LINK-USD",
-        "price_at_pick": 12.281
-    },
-    {
         "date": "2026-10-21",
         "ticker": "ADA-USD",
         "price_at_pick": 0.228
@@ -148,5 +143,10 @@
         "date": "2026-12-05",
         "ticker": "LINK-USD",
         "price_at_pick": 7.47
+    },
+    {
+        "date": "2026-12-08",
+        "ticker": "LINK-USD",
+        "price_at_pick": 7.422
     }
 ]

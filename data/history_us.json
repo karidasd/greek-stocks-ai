@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-20",
-        "ticker": "INTC",
-        "price_at_pick": 91.69
-    },
-    {
         "date": "2026-10-21",
         "ticker": "SMCI",
         "price_at_pick": 35.57
@@ -148,5 +143,10 @@
         "date": "2026-12-05",
         "ticker": "MSFT",
         "price_at_pick": 450.0
+    },
+    {
+        "date": "2026-12-08",
+        "ticker": "QCOM",
+        "price_at_pick": 155.93
     }
 ]
