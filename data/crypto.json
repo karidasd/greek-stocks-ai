@@ -1,24 +1,24 @@
 {
-    "date": "2026-12-08 05:48",
+    "date": "2026-12-09 02:55",
     "market_name": "Crypto",
     "stocks": [
         {
             "ticker": "BTC-USD",
             "name": "Bitcoin",
-            "price": 47381.5,
-            "change_pct": 2.1,
-            "rsi": 22.9,
+            "price": 47110.6,
+            "change_pct": -0.62,
+            "rsi": 24.1,
             "tech_tip": "BUY",
             "sentiment": "Bearish",
-            "sentiment_score": -0.2,
+            "sentiment_score": -0.33,
             "sparkline": [
-                59621.58203125,
                 58867.9921875,
                 52760.890625,
                 45358.2890625,
                 43018.3359375,
                 46408.94921875,
-                47381.5
+                47403.43359375,
+                47110.58984375
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -29,20 +29,20 @@
         {
             "ticker": "ETH-USD",
             "name": "Ethereum",
-            "price": 1447.9,
-            "change_pct": 1.16,
-            "rsi": 26.8,
+            "price": 1416.6,
+            "change_pct": -1.77,
+            "rsi": 26.3,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": -0.11,
             "sparkline": [
-                1661.653076171875,
                 1645.016357421875,
                 1610.9549560546875,
                 1412.350341796875,
                 1327.8858642578125,
                 1431.2723388671875,
-                1447.9200439453125
+                1442.10009765625,
+                1416.550048828125
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -53,20 +53,20 @@
         {
             "ticker": "SOL-USD",
             "name": "Solana",
-            "price": 59.83,
-            "change_pct": -2.32,
-            "rsi": 29.4,
+            "price": 59.19,
+            "change_pct": -0.1,
+            "rsi": 31.2,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                72.41195678710938,
                 70.442626953125,
                 68.79463958740234,
                 57.58253479003906,
                 56.543460845947266,
                 61.24931716918945,
-                59.83000183105469
+                59.24806213378906,
+                59.189998626708984
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -77,20 +77,20 @@
         {
             "ticker": "BNB-USD",
             "name": "Binance Coin",
-            "price": 451.17,
-            "change_pct": -1.64,
+            "price": 442.58,
+            "change_pct": -1.77,
             "rsi": 25.6,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
-            "sentiment_score": -0.14,
+            "sentiment_score": 0.03,
             "sparkline": [
-                565.0861206054688,
                 558.274658203125,
                 519.5386962890625,
                 428.86383056640625,
                 424.3717346191406,
                 458.6796569824219,
-                451.1700134277344
+                450.57513427734375,
+                442.5799865722656
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -101,20 +101,20 @@
         {
             "ticker": "XRP-USD",
             "name": "XRP",
-            "price": 0.794,
-            "change_pct": 3.13,
-            "rsi": 27.8,
+            "price": 0.785,
+            "change_pct": -0.41,
+            "rsi": 27.4,
             "tech_tip": "BUY",
-            "sentiment": "Neutral",
-            "sentiment_score": -0.01,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.29,
             "sparkline": [
-                0.9464520215988159,
                 0.9261080026626587,
                 0.8507170081138611,
                 0.7342020273208618,
                 0.7363719940185547,
                 0.7700920104980469,
-                0.7942000031471252
+                0.7879040241241455,
+                0.7846999764442444
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -125,20 +125,20 @@
         {
             "ticker": "ADA-USD",
             "name": "Cardano",
-            "price": 0.129,
-            "change_pct": 0.18,
-            "rsi": 31.7,
+            "price": 0.127,
+            "change_pct": -2.05,
+            "rsi": 32.6,
             "tech_tip": "BUY",
             "sentiment": "Bullish",
-            "sentiment_score": 0.17,
+            "sentiment_score": 0.16,
             "sparkline": [
-                0.14832699298858643,
                 0.14361299574375153,
                 0.14104099571704865,
                 0.12095200270414352,
                 0.12202800065279007,
                 0.12902399897575378,
-                0.12926000356674194
+                0.12932300567626953,
+                0.1266700029373169
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -149,20 +149,20 @@
         {
             "ticker": "AVAX-USD",
             "name": "Avalanche",
-            "price": 5.673,
-            "change_pct": -0.05,
-            "rsi": 26.2,
+            "price": 5.618,
+            "change_pct": 0.66,
+            "rsi": 28.8,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
-            "sentiment_score": -0.06,
+            "sentiment_score": 0.0,
             "sparkline": [
-                6.501021862030029,
                 6.373215198516846,
                 6.246644973754883,
                 5.424590110778809,
                 5.350613117218018,
                 5.675933837890625,
-                5.672999858856201
+                5.580892086029053,
+                5.618000030517578
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -173,20 +173,20 @@
         {
             "ticker": "DOGE-USD",
             "name": "Dogecoin",
-            "price": 0.049,
-            "change_pct": -1.11,
-            "rsi": 35.5,
+            "price": 0.048,
+            "change_pct": -1.14,
+            "rsi": 36.3,
             "tech_tip": "BUY",
             "sentiment": "Bullish",
-            "sentiment_score": 0.23,
+            "sentiment_score": 0.15,
             "sparkline": [
-                0.058706000447273254,
                 0.057693999260663986,
                 0.05645199865102768,
                 0.04685100167989731,
                 0.04450099915266037,
                 0.04905499890446663,
-                0.048510000109672546
+                0.048631999641656876,
+                0.04808000102639198
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -197,23 +197,23 @@
         {
             "ticker": "LINK-USD",
             "name": "Chainlink",
-            "price": 7.422,
-            "change_pct": -1.74,
-            "rsi": 27.8,
+            "price": 7.181,
+            "change_pct": -3.29,
+            "rsi": 27.2,
             "tech_tip": "BUY",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.3,
+            "sentiment": "Neutral",
+            "sentiment_score": 0.04,
             "sparkline": [
-                8.903470039367676,
                 8.835315704345703,
                 8.602862358093262,
                 7.532638072967529,
                 7.263047218322754,
                 7.553682804107666,
-                7.421999931335449
+                7.424956798553467,
+                7.181000232696533
             ],
             "volume_breakout": false,
-            "pattern": "Bullish Trend",
+            "pattern": "Death Cross",
             "pe_ratio": "N/A",
             "dividend_yield": 0,
             "upcoming_event": null
@@ -221,20 +221,20 @@
         {
             "ticker": "DOT-USD",
             "name": "Polkadot",
-            "price": 0.531,
-            "change_pct": 1.61,
-            "rsi": 26.7,
+            "price": 0.517,
+            "change_pct": -2.08,
+            "rsi": 27.0,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": -0.15,
             "sparkline": [
-                0.6678469777107239,
                 0.658614993095398,
                 0.6422070264816284,
                 0.5066699981689453,
                 0.508571982383728,
                 0.5226650238037109,
-                0.5310999751091003
+                0.5280809998512268,
+                0.5170999765396118
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -245,20 +245,20 @@
         {
             "ticker": "LTC-USD",
             "name": "Litecoin",
-            "price": 35.921,
-            "change_pct": 3.67,
-            "rsi": 37.5,
+            "price": 34.506,
+            "change_pct": -1.64,
+            "rsi": 35.0,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
-            "sentiment_score": 0.0,
+            "sentiment_score": 0.08,
             "sparkline": [
-                42.81169509887695,
                 41.6365966796875,
                 40.17169952392578,
                 33.59149932861328,
                 32.19780731201172,
                 34.64913558959961,
-                35.92100143432617
+                35.080509185791016,
+                34.50600051879883
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -269,20 +269,20 @@
         {
             "ticker": "NEAR-USD",
             "name": "NEAR",
-            "price": 2.965,
-            "change_pct": 2.63,
-            "rsi": 49.5,
+            "price": 2.848,
+            "change_pct": -3.03,
+            "rsi": 48.9,
             "tech_tip": "HOLD",
-            "sentiment": "Neutral",
-            "sentiment_score": -0.07,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.37,
             "sparkline": [
-                3.1550660133361816,
                 3.14083194732666,
                 3.4901480674743652,
                 2.9448161125183105,
                 2.818777084350586,
                 2.8890609741210938,
-                2.964900016784668
+                2.9369099140167236,
+                2.8478000164031982
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
@@ -293,20 +293,20 @@
         {
             "ticker": "FET-USD",
             "name": "Fetch.ai",
-            "price": 0.09,
-            "change_pct": -4.13,
-            "rsi": 34.6,
+            "price": 0.082,
+            "change_pct": -9.61,
+            "rsi": 31.4,
             "tech_tip": "BUY",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.27,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.14,
             "sparkline": [
-                0.12017799913883209,
                 0.11907400190830231,
                 0.11797899752855301,
                 0.09565799683332443,
                 0.09490899741649628,
                 0.09412799775600433,
-                0.0902400016784668
+                0.09107299894094467,
+                0.08231999725103378
             ],
             "volume_breakout": true,
             "pattern": "Bearish Trend",
@@ -315,7 +315,7 @@
             "upcoming_event": null
         }
     ],
-    "sotd": "LINK-USD",
+    "sotd": "XRP-USD",
     "fear_greed": {
         "score": 41,
         "status": "Fear"
@@ -324,6 +324,10 @@
         {
             "title": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn’t Over Yet. - Barron's",
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5"
+        },
+        {
+            "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRERubTJBSndsUHNldzZtZTQ4bE5YRFp6TS1YOWdzOUF0V2FLdEVZQVVyQWpMSUd6R3NUX0V2TXpwQnVSRnUxZWlMMWhTdDlyWXcyMHQ1d1VWOXdWMFdYY2c5NDVBdXVjbW4wNnBXTVgybUtkb0VLajZMQ2hNRDhQaTlnV2N6YUdjU2hDY2hqQ0RFSDFDOEFMalQyazNJTVBGc0dadjNFU1hkbjFxZlppdnZCVWxTclBFcms0dGUtUGNHNHdlaFhnVUdKWnYwVmhJSHRCS25nRjNQRVRrMm8tYkFmaVBRRGlwZDVGVC1hVTlpZkRhd0hldmJwOXlDU0ZDay1NTUozU2hGdXNqWFVpa0pZMV9MTVpRREpDdzdSb20wdw?oc=5"
         },
         {
             "title": "Bitcoin, Ethereum, XRP, Dogecoin Recover As Investors Grapple ‘Extreme Fear’: Analyst Says a BTC Retest o - Benzinga",
@@ -336,10 +340,6 @@
         {
             "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5"
-        },
-        {
-            "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaGZCMEFKbTBadG9YZUNVMklZU0xuMjJVVDYwaFBXUWt1eE1TdVZzQnBrYVVqWXJuZXVVcUc2M083VFQ1ckJOTDR6MHU5ZXlqR1RCdU8waXp2Qmd4bUUyaGs5RXlqMXlQOHo3bm9jU0xFVHh3N0pWeU9hdUZPNzZqekJuVXduczFha3hsZFhwWVN3Qi1YMFloQ1B4dTdKejhqN0Q5TnNyaExzb0VTSU1SajFxSmp6dS10OWl2cktZS3BOdUFxYkJMcVJiQ2Jrci1JVGl2WlZzZnFIN1pIcGplekdMWHJ0dDlDSC1IYUZsVXBCSUZWQXllSUdWMUxnMGs?oc=5"
         }
     ],
     "sotd_win_rate": {
