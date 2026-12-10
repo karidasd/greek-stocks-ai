@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-22",
-        "ticker": "LINK-USD",
-        "price_at_pick": 11.88
-    },
-    {
         "date": "2026-10-23",
         "ticker": "ADA-USD",
         "price_at_pick": 0.213
@@ -148,5 +143,10 @@
         "date": "2026-12-09",
         "ticker": "XRP-USD",
         "price_at_pick": 0.785
+    },
+    {
+        "date": "2026-12-10",
+        "ticker": "LTC-USD",
+        "price_at_pick": 36.275
     }
 ]

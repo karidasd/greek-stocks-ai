@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-09 02:55",
+    "date": "2026-12-10 07:06",
     "market_name": "Greek Stocks",
     "stocks": [
         {
@@ -7,23 +7,23 @@
             "name": "ΔΕΗ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 49.2,
+            "rsi": 45.8,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                22.100000381469727,
                 22.600000381469727,
                 22.780000686645508,
                 22.959999084472656,
                 23.0,
                 22.559999465942383,
+                22.5,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 17.44,
-            "dividend_yield": 266.0,
+            "pe_ratio": 17.77,
+            "dividend_yield": 262.0,
             "upcoming_event": null
         },
         {
@@ -31,23 +31,23 @@
             "name": "ΟΤΕ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 48.1,
+            "rsi": 48.8,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                17.989999771118164,
                 18.559999465942383,
                 18.639999389648438,
                 18.6299991607666,
                 18.290000915527344,
                 18.75,
+                18.510000228881836,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 11.79,
-            "dividend_yield": 481.0,
+            "pe_ratio": 11.66,
+            "dividend_yield": 493.0,
             "upcoming_event": null
         },
         {
@@ -55,23 +55,23 @@
             "name": "Εθνική Τράπεζα",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 50.4,
+            "rsi": 48.2,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                16.485000610351562,
                 16.7549991607666,
                 17.149999618530273,
                 16.850000381469727,
                 17.0,
                 16.635000228881836,
+                16.645000457763672,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 13.0,
-            "dividend_yield": 333.0,
+            "pe_ratio": 13.22,
+            "dividend_yield": 328.0,
             "upcoming_event": null
         },
         {
@@ -79,23 +79,23 @@
             "name": "Eurobank",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 57.5,
+            "rsi": 56.9,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                4.705999851226807,
                 4.757999897003174,
                 4.986000061035156,
                 4.849999904632568,
                 4.818999767303467,
                 4.789999961853027,
+                4.889999866485596,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 12.22,
-            "dividend_yield": 275.0,
+            "pe_ratio": 12.33,
+            "dividend_yield": 267.0,
             "upcoming_event": null
         },
         {
@@ -103,23 +103,23 @@
             "name": "Alpha Bank",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 44.7,
+            "rsi": 45.8,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                4.265999794006348,
                 4.375,
                 4.493000030517578,
                 4.468999862670898,
                 4.400000095367432,
                 4.297999858856201,
+                4.354000091552734,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 10.37,
-            "dividend_yield": 281.0,
+            "pe_ratio": 11.03,
+            "dividend_yield": 275.0,
             "upcoming_event": null
         },
         {
@@ -127,71 +127,71 @@
             "name": "Τράπεζα Πειραιώς",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 45.2,
+            "rsi": 44.7,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                9.57800006866455,
                 9.699999809265137,
                 10.0600004196167,
                 9.711999893188477,
                 9.649999618530273,
                 9.430000305175781,
+                9.513999938964844,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 10.81,
-            "dividend_yield": 424.0,
-            "upcoming_event": "Αποκοπή Μερίσματος σε 11 μέρες"
+            "pe_ratio": 11.17,
+            "dividend_yield": 411.0,
+            "upcoming_event": "Αποκοπή Μερίσματος σε 10 μέρες"
         },
         {
             "ticker": "MOH.AT",
             "name": "Motor Oil",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 47.7,
-            "tech_tip": "HOLD",
+            "rsi": 39.3,
+            "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                55.95000076293945,
                 58.599998474121094,
                 59.25,
                 59.150001525878906,
                 61.650001525878906,
                 59.45000076293945,
+                56.20000076293945,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 3.86,
-            "dividend_yield": 300.0,
-            "upcoming_event": "Αποκοπή Μερίσματος σε 11 μέρες"
+            "pe_ratio": 3.82,
+            "dividend_yield": 321.0,
+            "upcoming_event": "Αποκοπή Μερίσματος σε 10 μέρες"
         },
         {
             "ticker": "ELPE.AT",
             "name": "HelleniQ Energy",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 61.8,
+            "rsi": 59.9,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                16.59000015258789,
                 17.149999618530273,
                 17.639999389648438,
                 17.700000762939453,
                 18.260000228881836,
                 17.889999389648438,
+                17.690000534057617,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 3.24,
-            "dividend_yield": 448.0,
+            "pe_ratio": 3.25,
+            "dividend_yield": 452.0,
             "upcoming_event": null
         },
         {
@@ -199,23 +199,23 @@
             "name": "ΓΕΚ ΤΕΡΝΑ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 56.8,
+            "rsi": 56.2,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                42.41999816894531,
                 43.900001525878906,
                 44.7400016784668,
                 44.599998474121094,
                 44.97999954223633,
                 44.20000076293945,
+                44.84000015258789,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 28.2,
-            "dividend_yield": 93.0,
+            "dividend_yield": 91.0,
             "upcoming_event": null
         },
         {
@@ -223,23 +223,23 @@
             "name": "ΤΙΤΑΝ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 71.4,
-            "tech_tip": "SELL",
+            "rsi": 50.6,
+            "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                44.65999984741211,
                 45.41999816894531,
                 46.20000076293945,
                 46.13999938964844,
                 46.439998626708984,
                 46.5,
+                44.720001220703125,
                 NaN
             ],
-            "volume_breakout": false,
+            "volume_breakout": true,
             "pattern": "Bearish Trend",
-            "pe_ratio": 10.45,
-            "dividend_yield": 237.0,
+            "pe_ratio": 9.92,
+            "dividend_yield": 249.0,
             "upcoming_event": null
         },
         {
@@ -247,23 +247,23 @@
             "name": "Cenergy",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 39.5,
-            "tech_tip": "BUY",
+            "rsi": 41.6,
+            "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                21.139999389648438,
                 21.100000381469727,
                 21.940000534057617,
                 21.940000534057617,
                 21.399999618530273,
                 20.799999237060547,
+                21.100000381469727,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 19.01,
-            "dividend_yield": 125.0,
+            "pe_ratio": 19.12,
+            "dividend_yield": 123.0,
             "upcoming_event": null
         },
         {
@@ -271,35 +271,35 @@
             "name": "Viohalco",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 26.3,
+            "rsi": 26.6,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                14.279999732971191,
                 14.199999809265137,
                 14.619999885559082,
                 14.5600004196167,
                 14.579999923706055,
                 14.34000015258789,
+                14.239999771118164,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 11.58,
-            "dividend_yield": 188.0,
+            "pe_ratio": 11.46,
+            "dividend_yield": 191.0,
             "upcoming_event": null
         }
     ],
     "sotd": "VIO.AT",
     "fear_greed": {
-        "score": 50,
+        "score": 49,
         "status": "Neutral"
     },
     "market_news": [
         {
-            "title": "Χρηματιστήριο Αθηνών: Προσεγγίζει τις 2.600 μονάδες ο Γενικός Δείκτης - Voria",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTA0cUk4X1JqTmg1SWRpdklWQkdwd2d0UGxranBjNDVkVDlYNHU5RmkwMXpTTlYzSFNoVC1rS1FYbTVUVUpqOHBaT3kzRE9zbVNFNXRVamlhbHEtRVBGVURwNi1qY3FMT093OEpWeWk3MUZkbDFIMVhFaVNlbmhSZ0JmVE5uY0wxc2FIR1gxcEVRRVAzN3ZpU3F5Skxldw?oc=5"
+            "title": "Χρηματιστήριο Αθηνών: Αλλαγή σκηνικού και ήπιες απώλειες εν αναμονή της Fed - Voria",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTY1cFNxbkxqZkRfZlYxaVBIVlVhN181U0NDWFZDN3prM055RXpUTXB6cENqdDd3dm1nUnBCRVlFb01IZ2VYY2NJSkt5NVl4TmR0Tkt6ckttVWZMcGpQQWV0OHR1bjZzRWg3TDJ2M2lGa2duVGYzMnpFSi1iejFIRWNuRHNJU2thUkszYUVKeURKUzBESEM0OWU1UWNlNDkwT0ZKTlprOA?oc=5"
         },
         {
             "title": "Χρηματιστήριο Αθηνών: Αδύναμο να απορροφήσει τις πιέσεις – Τα στηρίγματα από την Goldman Sachs - Οικονομικός Ταχυδρόμος",
@@ -310,12 +310,12 @@
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ld1ZDczdISUJuMjhQN3d6cEZhYjdidXk0dWkyY1hLNWJuNVJOLUl4VV83UDBYc2s5VWJtQ2RHUHZYbmN4WGFDMnAwOEhiSFZVbjBNWk4wNXdTV3V4MXJ2eUE1Q3E1TmVpLV9nRTJoUi1hV3NuQ19Wd2lVWWU?oc=5"
         },
         {
-            "title": "Goldman Sachs για Ελλάδα: Overweight στο Χρηματιστήριο, χρέος κοντά στο 100% του ΑΕΠ και εκλογές τον Μάιο του 2027 - mononews.gr",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWs2SHdjQlU0VFdRVzl0bjNhTjc5c0JCUlpEaW5QLVVBc08xOXZFYTJmOW5wYTZreXBwT3RoX3RacXBxeDVGY2ZiV3ZuTnZLSUM5YmNETE9DM1hhc2YtSWdvLWpEQnB0bzhFN19yQTZMM1pVdmZjQzgwMkhDcjA1UW1uQTc1alhxTUdtSjRwNmpVcU5VWkZtazJpQ0pKQlYtbzdLd2lFZGIxTmMzS0o2M2lCVHRrM2t2VWpuY2thcVBRNWZKZDdQcXU4UWZucXVMZzZyTERNcF9MMXpE?oc=5"
-        },
-        {
             "title": "150 χρόνια Χρηματιστήριο Αξιών Αθηνών: Από την Ωραία Ελλάδα στο ψηφιακό ταμπλό - Athens Voice",
             "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdElyZXoyNkJiMU5OcWQzU2I0WVhCNlhxZmd0UTJNQjJuQUpYSnVOODJSS2MwRXNCbFlGWF9MZGNXTVBqeW5qQzd2b21ncHFFS3hraWI2MTZLQmoxbkhQakNyWWE1d2I3ckNVblJRMm1Kd0ZsYnFwbWdGWm5QblBCWGZ2SWhMc1dVYkEyaG9nc3l0UE55TE9KWGRUbUtMWll0OXRGcGRYY3ZZZ2tXR1JjSHBrYVAzdXB2U0wzNW1CbFVRZDRXUUMyOWNFbWNSeVBrbXlPUmpEZkNMR1lGM3fSAeMBQVVfeXFMT3RmTGVrVnNEWnNhWV8wZ1BHZmhRdTlWOWlnWEhMRzdfdi1ySE9fNGx5UU9xcFU2UmpFNEZjVVBjNWtobVh3LUx3YUVSdG8zR0p1eFhQck51NDRUY3dldjliZkRpRVlXc3dSYXMyekJmZk1zenpYLUVfSmg5bkpkSkIzVmZwelRBNE5Id1dQa3pnM1F6SlNPalhBaE1qVHUwRzBsUzhScllNaVktVGxXRHVacUlSRFlmV28zNzZZYlg1X3RGWkhPRklOR0ZmR3YwcG5BT25WbmJrSXdRcy1VVzRZWE0?oc=5"
+        },
+        {
+            "title": "Χρηματιστήριο Αθηνών: Προσεγγίζει τις 2.600 μονάδες ο Γενικός Δείκτης - Voria",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTA0cUk4X1JqTmg1SWRpdklWQkdwd2d0UGxranBjNDVkVDlYNHU5RmkwMXpTTlYzSFNoVC1rS1FYbTVUVUpqOHBaT3kzRE9zbVNFNXRVamlhbHEtRVBGVURwNi1qY3FMT093OEpWeWk3MUZkbDFIMVhFaVNlbmhSZ0JmVE5uY0wxc2FIR1gxcEVRRVAzN3ZpU3F5Skxldw?oc=5"
         }
     ],
     "sotd_win_rate": {
