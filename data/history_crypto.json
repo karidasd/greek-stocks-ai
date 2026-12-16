@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-28",
-        "ticker": "AVAX-USD",
-        "price_at_pick": 9.049
-    },
-    {
         "date": "2026-10-29",
         "ticker": "LINK-USD",
         "price_at_pick": 11.007
@@ -148,5 +143,10 @@
         "date": "2026-12-15",
         "ticker": "NEAR-USD",
         "price_at_pick": 2.342
+    },
+    {
+        "date": "2026-12-16",
+        "ticker": "NEAR-USD",
+        "price_at_pick": 2.276
     }
 ]
