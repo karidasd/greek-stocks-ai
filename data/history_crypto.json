@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-10-29",
-        "ticker": "LINK-USD",
-        "price_at_pick": 11.007
-    },
-    {
         "date": "2026-10-30",
         "ticker": "DOT-USD",
         "price_at_pick": 0.973
@@ -148,5 +143,10 @@
         "date": "2026-12-16",
         "ticker": "NEAR-USD",
         "price_at_pick": 2.276
+    },
+    {
+        "date": "2026-12-17",
+        "ticker": "NEAR-USD",
+        "price_at_pick": 2.304
     }
 ]
