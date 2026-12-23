@@ -1,16 +1,16 @@
 {
-    "date": "2026-12-22 22:27",
+    "date": "2026-12-23 22:12",
     "market_name": "US Tech",
     "stocks": [
         {
             "ticker": "AAPL",
             "name": "Apple",
-            "price": 341.54,
-            "change_pct": -0.14,
-            "rsi": 41.7,
+            "price": 342.43,
+            "change_pct": 0.12,
+            "rsi": 42.5,
             "tech_tip": "HOLD",
-            "sentiment": "Neutral",
-            "sentiment_score": 0.0,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.77,
             "sparkline": [
                 332.6700134277344,
                 327.67999267578125,
@@ -18,23 +18,23 @@
                 328.7300109863281,
                 337.760009765625,
                 342.010009765625,
-                341.5400085449219
+                342.42999267578125
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 38.03,
+            "pe_ratio": 38.18,
             "dividend_yield": 33.0,
             "upcoming_event": null
         },
         {
             "ticker": "MSFT",
             "name": "Microsoft",
-            "price": 458.91,
-            "change_pct": 0.03,
-            "rsi": 43.9,
+            "price": 460.21,
+            "change_pct": 0.32,
+            "rsi": 44.4,
             "tech_tip": "HOLD",
             "sentiment": "Bullish",
-            "sentiment_score": 0.24,
+            "sentiment_score": 0.25,
             "sparkline": [
                 428.19000244140625,
                 422.2799987792969,
@@ -42,23 +42,23 @@
                 439.20001220703125,
                 452.1499938964844,
                 458.760009765625,
-                458.9100036621094
+                460.2099914550781
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 23.95,
+            "pe_ratio": 24.02,
             "dividend_yield": 89.0,
             "upcoming_event": null
         },
         {
             "ticker": "NVDA",
             "name": "Nvidia",
-            "price": 134.93,
-            "change_pct": -4.6,
-            "rsi": 38.2,
-            "tech_tip": "BUY",
+            "price": 140.81,
+            "change_pct": -0.45,
+            "rsi": 41.6,
+            "tech_tip": "HOLD",
             "sentiment": "Bearish",
-            "sentiment_score": -0.23,
+            "sentiment_score": -0.21,
             "sparkline": [
                 123.62000274658203,
                 119.22000122070312,
@@ -66,20 +66,20 @@
                 137.77000427246094,
                 141.22000122070312,
                 141.44000244140625,
-                134.92999267578125
+                140.80999755859375
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 14.49,
+            "pe_ratio": 15.86,
             "dividend_yield": 73.0,
             "upcoming_event": null
         },
         {
             "ticker": "TSLA",
             "name": "Tesla",
-            "price": 392.16,
-            "change_pct": 0.16,
-            "rsi": 37.5,
+            "price": 394.02,
+            "change_pct": 0.63,
+            "rsi": 38.4,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": -0.15,
@@ -90,23 +90,23 @@
                 376.0299987792969,
                 393.3299865722656,
                 391.5400085449219,
-                392.1600036621094
+                394.0199890136719
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 435.73,
+            "pe_ratio": 414.76,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "GOOG",
             "name": "Alphabet",
-            "price": 286.02,
-            "change_pct": 0.05,
-            "rsi": 48.2,
+            "price": 285.5,
+            "change_pct": -0.13,
+            "rsi": 47.8,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
-            "sentiment_score": -0.03,
+            "sentiment_score": 0.04,
             "sparkline": [
                 263.0400085449219,
                 258.9200134277344,
@@ -114,23 +114,23 @@
                 275.2900085449219,
                 278.6099853515625,
                 285.8699951171875,
-                286.0199890136719
+                285.5
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 14.76,
+            "pe_ratio": 14.73,
             "dividend_yield": 32.0,
             "upcoming_event": null
         },
         {
             "ticker": "AMZN",
             "name": "Amazon",
-            "price": 272.83,
-            "change_pct": 1.19,
-            "rsi": 60.1,
+            "price": 273.24,
+            "change_pct": 1.34,
+            "rsi": 60.4,
             "tech_tip": "HOLD",
             "sentiment": "Bullish",
-            "sentiment_score": 0.23,
+            "sentiment_score": 0.16,
             "sparkline": [
                 253.27999877929688,
                 250.8699951171875,
@@ -138,23 +138,23 @@
                 259.42999267578125,
                 264.3800048828125,
                 269.6199951171875,
-                272.8299865722656
+                273.239990234375
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 22.06,
+            "pe_ratio": 22.09,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "META",
             "name": "Meta",
-            "price": 732.04,
-            "change_pct": 1.32,
-            "rsi": 70.7,
+            "price": 730.22,
+            "change_pct": 1.07,
+            "rsi": 70.5,
             "tech_tip": "SELL",
-            "sentiment": "Neutral",
-            "sentiment_score": 0.07,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.17,
             "sparkline": [
                 659.1400146484375,
                 657.719970703125,
@@ -162,23 +162,23 @@
                 703.7999877929688,
                 712.4600219726562,
                 722.489990234375,
-                732.0399780273438
+                730.219970703125
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 24.98,
+            "pe_ratio": 24.91,
             "dividend_yield": 30.0,
             "upcoming_event": null
         },
         {
             "ticker": "AMD",
             "name": "AMD",
-            "price": 475.64,
-            "change_pct": -5.8,
-            "rsi": 52.8,
+            "price": 487.62,
+            "change_pct": -3.43,
+            "rsi": 54.9,
             "tech_tip": "HOLD",
-            "sentiment": "Neutral",
-            "sentiment_score": -0.03,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.26,
             "sparkline": [
                 408.5,
                 415.7900085449219,
@@ -186,23 +186,23 @@
                 507.17999267578125,
                 512.8400268554688,
                 504.94000244140625,
-                475.6400146484375
+                487.6199951171875
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 101.63,
+            "pe_ratio": 104.19,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "NFLX",
             "name": "Netflix",
-            "price": 63.2,
-            "change_pct": 0.21,
-            "rsi": 60.7,
+            "price": 64.75,
+            "change_pct": 2.66,
+            "rsi": 64.6,
             "tech_tip": "HOLD",
-            "sentiment": "Bearish",
-            "sentiment_score": -0.18,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.03,
             "sparkline": [
                 59.40999984741211,
                 58.56999969482422,
@@ -210,23 +210,23 @@
                 60.47999954223633,
                 61.529998779296875,
                 63.06999969482422,
-                63.20000076293945
+                64.75
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 18.27,
+            "pe_ratio": 18.66,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "INTC",
             "name": "Intel",
-            "price": 56.87,
-            "change_pct": -3.94,
-            "rsi": 44.3,
+            "price": 58.0,
+            "change_pct": -2.03,
+            "rsi": 45.9,
             "tech_tip": "HOLD",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.34,
+            "sentiment": "Neutral",
+            "sentiment_score": 0.06,
             "sparkline": [
                 51.86000061035156,
                 51.31999969482422,
@@ -234,23 +234,23 @@
                 58.59000015258789,
                 58.79999923706055,
                 59.20000076293945,
-                56.869998931884766
+                58.0
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 31.7,
+            "pe_ratio": 32.33,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "PLTR",
             "name": "Palantir",
-            "price": 205.75,
-            "change_pct": -0.62,
-            "rsi": 67.6,
+            "price": 207.83,
+            "change_pct": 0.38,
+            "rsi": 69.5,
             "tech_tip": "SELL",
-            "sentiment": "Bearish",
-            "sentiment_score": -0.18,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.01,
             "sparkline": [
                 175.88999938964844,
                 177.9600067138672,
@@ -258,23 +258,23 @@
                 194.8000030517578,
                 204.25999450683594,
                 207.0399932861328,
-                205.75
+                207.8300018310547
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 135.36,
+            "pe_ratio": 139.48,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "SMCI",
             "name": "Super Micro",
-            "price": 25.98,
-            "change_pct": -1.78,
-            "rsi": 51.4,
+            "price": 27.4,
+            "change_pct": 3.59,
+            "rsi": 56.2,
             "tech_tip": "HOLD",
             "sentiment": "Bullish",
-            "sentiment_score": 0.6,
+            "sentiment_score": 0.71,
             "sparkline": [
                 21.200000762939453,
                 21.09000015258789,
@@ -282,23 +282,23 @@
                 25.440000534057617,
                 26.059999465942383,
                 26.450000762939453,
-                25.979999542236328
+                27.399999618530273
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 5.66,
+            "pe_ratio": 5.78,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "ARM",
             "name": "ARM",
-            "price": 187.13,
-            "change_pct": -5.11,
-            "rsi": 55.8,
+            "price": 187.6,
+            "change_pct": -4.87,
+            "rsi": 56.1,
             "tech_tip": "HOLD",
-            "sentiment": "Neutral",
-            "sentiment_score": -0.02,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.17,
             "sparkline": [
                 151.89999389648438,
                 156.44000244140625,
@@ -306,23 +306,23 @@
                 192.60000610351562,
                 195.25,
                 197.1999969482422,
-                187.1300048828125
+                187.60000610351562
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 215.09,
+            "pe_ratio": 215.63,
             "dividend_yield": 0,
             "upcoming_event": null
         },
         {
             "ticker": "AVGO",
             "name": "Broadcom",
-            "price": 388.94,
-            "change_pct": -2.71,
-            "rsi": 67.1,
+            "price": 399.65,
+            "change_pct": -0.04,
+            "rsi": 72.5,
             "tech_tip": "SELL",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.16,
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
             "sparkline": [
                 347.4790344238281,
                 349.3056945800781,
@@ -330,23 +330,23 @@
                 388.33367919921875,
                 390.3299865722656,
                 399.7900085449219,
-                388.94000244140625
+                399.6499938964844
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 41.78,
+            "pe_ratio": 42.93,
             "dividend_yield": 74.0,
             "upcoming_event": null
         },
         {
             "ticker": "QCOM",
             "name": "Qualcomm",
-            "price": 161.79,
-            "change_pct": -2.03,
-            "rsi": 47.4,
+            "price": 164.19,
+            "change_pct": -0.58,
+            "rsi": 49.0,
             "tech_tip": "HOLD",
             "sentiment": "Bullish",
-            "sentiment_score": 0.25,
+            "sentiment_score": 0.27,
             "sparkline": [
                 148.35000610351562,
                 145.97999572753906,
@@ -354,44 +354,44 @@
                 168.00999450683594,
                 168.85000610351562,
                 165.14999389648438,
-                161.7899932861328
+                164.19000244140625
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 12.74,
+            "pe_ratio": 12.93,
             "dividend_yield": 219.0,
             "upcoming_event": null
         }
     ],
-    "sotd": "SMCI",
+    "sotd": "AAPL",
     "fear_greed": {
-        "score": 53,
-        "status": "Neutral"
+        "score": 56,
+        "status": "Greed"
     },
     "market_news": [
         {
-            "title": "U.S. Stocks Fall as AI, War Worries Return - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5"
-        },
-        {
-            "title": "Wall Street weighs the fallout from new AI chip restrictions - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5"
+            "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
         },
         {
             "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
             "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5"
         },
         {
-            "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
+            "title": "Tech stocks fall and help break Wall Street’s 4-day winning streak - AP News",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5"
         },
         {
-            "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5"
+            "title": "Stock Market News, Dec. 22, 2026: Chip Restrictions Send Tech Stocks Lower - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFdEUkV2cjdhSEtEbDBlSE1BYy0yaXZOMEhWb1lBM0YydmNkSVBwal9iNUdiSUo4WE5NeDd0Z0VSTm02TEtyQWVKS1pNWlpfOUlTVFdoR094V09LLTQwS29rVWhGMEJTNWxZUHNHek1ZamF4WXdBV3BkdmgyVWFaZVE4Y05iR28?oc=5"
+        },
+        {
+            "title": "NASDAQ falls as investors worry about new chips restriction - BBC",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5teTlONmRTMWh3Yzl6SFF3RnR4YXRfRkVXQWo1NnpiVGpZbF9EVk92VXBodnJ2eGVRcGVRQkVBYmxkbzRYWTdjdVhnM0lPUkdfVUo2TDhSYUk?oc=5"
         }
     ],
     "sotd_win_rate": {
-        "rate": 60.0,
+        "rate": 73.3,
         "total": 30
     }
 }

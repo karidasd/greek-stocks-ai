@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-22 22:27",
+    "date": "2026-12-23 22:11",
     "market_name": "Greek Stocks",
     "stocks": [
         {
@@ -7,23 +7,23 @@
             "name": "ΔΕΗ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 46.9,
+            "rsi": 43.5,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                21.260000228881836,
                 20.440000534057617,
                 20.899999618530273,
                 21.719999313354492,
                 22.100000381469727,
                 22.420000076293945,
+                22.200000762939453,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 17.21,
-            "dividend_yield": 271.0,
+            "pe_ratio": 16.98,
+            "dividend_yield": 270.0,
             "upcoming_event": null
         },
         {
@@ -31,23 +31,23 @@
             "name": "ΟΤΕ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 76.3,
+            "rsi": 79.6,
             "tech_tip": "SELL",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                18.93000030517578,
                 19.059999465942383,
                 19.600000381469727,
                 19.899999618530273,
                 20.079999923706055,
                 20.399999618530273,
+                20.899999618530273,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 13.31,
-            "dividend_yield": 449.0,
+            "pe_ratio": 13.18,
+            "dividend_yield": 432.0,
             "upcoming_event": null
         },
         {
@@ -55,23 +55,23 @@
             "name": "Εθνική Τράπεζα",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 34.1,
+            "rsi": 35.2,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                15.71500015258789,
                 14.640000343322754,
                 15.0,
                 15.520000457763672,
                 15.579999923706055,
                 15.5600004196167,
+                15.420000076293945,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 12.05,
-            "dividend_yield": 356.0,
+            "pe_ratio": 12.02,
+            "dividend_yield": 360.0,
             "upcoming_event": null
         },
         {
@@ -79,23 +79,23 @@
             "name": "Eurobank",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 41.8,
+            "rsi": 42.6,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                4.623000144958496,
                 4.5,
                 4.583000183105469,
                 4.7170000076293945,
                 4.675000190734863,
                 4.760000228881836,
+                4.650000095367432,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 11.62,
-            "dividend_yield": 282.0,
+            "pe_ratio": 11.59,
+            "dividend_yield": 283.0,
             "upcoming_event": null
         },
         {
@@ -103,23 +103,23 @@
             "name": "Alpha Bank",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 37.3,
+            "rsi": 38.4,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                4.129000186920166,
                 3.806999921798706,
                 3.9010000228881836,
                 4.150000095367432,
                 4.116000175476074,
                 4.142000198364258,
+                4.150000095367432,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 10.38,
-            "dividend_yield": 294.0,
+            "pe_ratio": 10.09,
+            "dividend_yield": 292.0,
             "upcoming_event": null
         },
         {
@@ -127,23 +127,23 @@
             "name": "Τράπεζα Πειραιώς",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 34.9,
+            "rsi": 39.0,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                8.939332008361816,
                 8.50611400604248,
                 8.672279357910156,
                 9.12923526763916,
                 9.0600004196167,
                 9.10200023651123,
+                9.050000190734863,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 10.28,
-            "dividend_yield": 437.0,
+            "pe_ratio": 10.13,
+            "dividend_yield": 552.0,
             "upcoming_event": null
         },
         {
@@ -151,23 +151,23 @@
             "name": "Motor Oil",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 35.4,
+            "rsi": 37.8,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                51.49567794799805,
                 48.59688186645508,
                 48.59688186645508,
                 50.45685958862305,
                 52.089290618896484,
                 52.849998474121094,
+                53.54999923706055,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 3.68,
-            "dividend_yield": 339.0,
+            "pe_ratio": 3.52,
+            "dividend_yield": 371.0,
             "upcoming_event": null
         },
         {
@@ -175,47 +175,47 @@
             "name": "HelleniQ Energy",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 45.7,
+            "rsi": 44.9,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                16.219999313354492,
                 15.539999961853027,
                 15.640000343322754,
                 16.600000381469727,
                 17.149999618530273,
                 17.200000762939453,
+                17.18000030517578,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 3.15,
-            "dividend_yield": 467.0,
-            "upcoming_event": "Αποκοπή Μερίσματος σε 26 μέρες"
+            "pe_ratio": 3.04,
+            "dividend_yield": 466.0,
+            "upcoming_event": "Αποκοπή Μερίσματος σε 25 μέρες"
         },
         {
             "ticker": "GEKTERNA.AT",
             "name": "ΓΕΚ ΤΕΡΝΑ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 26.4,
+            "rsi": 26.8,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                42.0,
                 40.0,
                 39.119998931884766,
                 39.29999923706055,
                 39.599998474121094,
                 40.0,
+                39.97999954223633,
                 NaN
             ],
-            "volume_breakout": true,
+            "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 25.14,
-            "dividend_yield": 103.0,
+            "pe_ratio": 25.58,
+            "dividend_yield": 102.0,
             "upcoming_event": null
         },
         {
@@ -223,23 +223,23 @@
             "name": "ΤΙΤΑΝ",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 26.6,
+            "rsi": 27.9,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                41.220001220703125,
                 39.0,
                 39.5,
                 41.52000045776367,
                 40.91999816894531,
                 41.0,
+                41.18000030517578,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 9.62,
-            "dividend_yield": 269.0,
+            "pe_ratio": 9.32,
+            "dividend_yield": 267.0,
             "upcoming_event": null
         },
         {
@@ -247,23 +247,23 @@
             "name": "Cenergy",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 33.2,
-            "tech_tip": "BUY",
+            "rsi": 47.9,
+            "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                19.399999618530273,
                 18.799999237060547,
                 18.700000762939453,
                 19.350000381469727,
                 19.799999237060547,
                 20.100000381469727,
+                21.639999389648438,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 19.5,
-            "dividend_yield": 131.0,
+            "pe_ratio": 19.98,
+            "dividend_yield": 120.0,
             "upcoming_event": null
         },
         {
@@ -271,30 +271,30 @@
             "name": "Viohalco",
             "price": NaN,
             "change_pct": NaN,
-            "rsi": 26.3,
-            "tech_tip": "BUY",
+            "rsi": 40.1,
+            "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
             "sparkline": [
-                12.859999656677246,
                 12.399999618530273,
                 12.5600004196167,
                 12.800000190734863,
                 13.0,
                 13.180000305175781,
+                13.84000015258789,
                 NaN
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 11.25,
-            "dividend_yield": 208.0,
+            "pe_ratio": 11.22,
+            "dividend_yield": 195.0,
             "upcoming_event": null
         }
     ],
     "sotd": "ETE.AT",
     "fear_greed": {
-        "score": 44,
-        "status": "Fear"
+        "score": 46,
+        "status": "Neutral"
     },
     "market_news": [
         {
@@ -314,8 +314,8 @@
             "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa2dzWjg5YVJpVXZlQk8tNmFPeGFzZ09uZEhNYm9peVVzZ2hkQUc1SDE5RVZJb29SRXJ2T2h4VGJSUXRnWEwtaWptTklsMG1hSWZ0Q3NCSG9KTmdvdExkcnNHalB2cTdTZWlBTWdwcFpVbjdNV0JNbVRIMm95cWR6b3lTRUVxcS1RSVVHM0QxdVpTaVZNbVFEUlhvOEg5UFc4WDJmbE5hbzFKdDJXcW8tN01mVWVvYjB2c3ZpbElpelJhU05GQUo2bER3Rl9EU19uSUJvTGJIb2dIT0xV?oc=5"
         },
         {
-            "title": "Χρηματιστήριο Αθηνών: «Βουτιά» κάτω από τις 2.500 μονάδες εν μέσω εκλογολογίας - Γιατί πάγωσε ο ΓΔΤ - CNN.gr",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHV1cjJiY0ZobzRKRkdtRFpBN0t0UlVqQUFWaVhPRW4xTzFTc1huMHgxUlhnSU5tNHk4RXVLVXVpMnRldTRMSUVLZ1paSVBxRjllclg0WjY5TDhmTGVqV3BtR0ZxcEhVU0t1cXlwd1lOaW5oQ3EzNHdvMTVJbDlBd3dXWjdBV09SQTRoaFJYUXdveXBjYXdoMEo4S3FOQWE2c3AxWHJGX2VnaVhJMlMySHQ4VEpfUQ?oc=5"
+            "title": "«Πάγωσαν» οι συναλλαγές στο Χρηματιστήριο Αθηνών: Διακόπηκε η λειτουργία λόγω τεχνικού προβλήματος - Reader.gr",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ21HNHl2WnNOMEZKMVZ4azF3QUdDSkM5LV8teVRNaVlta3gyOTNycGhtUHprbVVMMGp5dHpXaXhLVEUwZWdVUzBFaGlVUFhNTDE0OEVNd3V1SE1HNENKR3Y5dEZSeVpjR0lwZUo3d0wyVlFWZC1wdlNIeUFmUmRUclNGMGcwWE9CT2sweEhObFJoa0hFdVdMdGhfUXBoc0tfZGRkY2xxRzZ2WnZjM2fSAbMBQVVfeXFMTm96YTVGZWJiaVBjQU9qUmJmS3FwVVJhMHEwR2VaMW5RR0l6Zzc1eENaWkpnYkpLd3Q5Nm1lQ0pCOFlhYU9nc2pidW50b2w0QzZSS2h1UVBLVGJ4RmZQQjgzdC1CM0RBMHlIWXNoUVI1clNOTW1zN2NPT0hjY3RQMEFQeXFpeDBXVWN5WnJDQUMtZmY5M1ZRM0tkUWVPbWZQdGhnZEJ1Tml1S001b3NSLUtVeWM?oc=5"
         }
     ],
     "sotd_win_rate": {
