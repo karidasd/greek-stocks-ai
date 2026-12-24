@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-11-06",
-        "ticker": "SMCI",
-        "price_at_pick": 28.76
-    },
-    {
         "date": "2026-11-10",
         "ticker": "GOOG",
         "price_at_pick": 286.01
@@ -148,5 +143,10 @@
         "date": "2026-12-23",
         "ticker": "AAPL",
         "price_at_pick": 342.43
+    },
+    {
+        "date": "2026-12-24",
+        "ticker": "QCOM",
+        "price_at_pick": 164.86
     }
 ]
