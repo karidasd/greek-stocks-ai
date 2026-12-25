@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-24 22:11",
+    "date": "2026-12-25 22:11",
     "market_name": "Greek Stocks",
     "stocks": [
         {
@@ -192,7 +192,7 @@
             "pattern": "Bullish Trend",
             "pe_ratio": 3.04,
             "dividend_yield": 483.0,
-            "upcoming_event": "Αποκοπή Μερίσματος σε 24 μέρες"
+            "upcoming_event": "Αποκοπή Μερίσματος σε 23 μέρες"
         },
         {
             "ticker": "GEKTERNA.AT",
@@ -214,7 +214,7 @@
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 25.58,
+            "pe_ratio": 26.42,
             "dividend_yield": 101.0,
             "upcoming_event": null
         },
@@ -306,16 +306,16 @@
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVUwYmZxY05EeWhtTDBXdExOR2dXSHRLQjA5djBOMjNPVU9LT29WX0s3aWl1OWo4UHVMR0VsY3d6WVhqTFZSYThYQ2wzSEZnb1ZhZzNKdUxoWTlWNFNib2JvcWpBcFZ0OU1Pdzlab05wX1NEYVN1M3VDWTI3dVlDMU43OHRtX2xmMEg4LVRVYlliTkJxM21CTWxOLV84bWl2Y2c4c0hESUJEdzQ?oc=5"
         },
         {
+            "title": "150 χρόνια Χρηματιστήριο Αξιών Αθηνών: Από την Ωραία Ελλάδα στο ψηφιακό ταμπλό - Athens Voice",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdElyZXoyNkJiMU5OcWQzU2I0WVhCNlhxZmd0UTJNQjJuQUpYSnVOODJSS2MwRXNCbFlGWF9MZGNXTVBqeW5qQzd2b21ncHFFS3hraWI2MTZLQmoxbkhQakNyWWE1d2I3ckNVblJRMm1Kd0ZsYnFwbWdGWm5QblBCWGZ2SWhMc1dVYkEyaG9nc3l0UE55TE9KWGRUbUtMWll0OXRGcGRYY3ZZZ2tXR1JjSHBrYVAzdXB2U0wzNW1CbFVRZDRXUUMyOWNFbWNSeVBrbXlPUmpEZkNMR1lGM3fSAeMBQVVfeXFMT3RmTGVrVnNEWnNhWV8wZ1BHZmhRdTlWOWlnWEhMRzdfdi1ySE9fNGx5UU9xcFU2UmpFNEZjVVBjNWtobVh3LUx3YUVSdG8zR0p1eFhQck51NDRUY3dldjliZkRpRVlXc3dSYXMyekJmZk1zenpYLUVfSmg5bkpkSkIzVmZwelRBNE5Id1dQa3pnM1F6SlNPalhBaE1qVHUwRzBsUzhScllNaVktVGxXRHVacUlSRFlmV28zNzZZYlg1X3RGWkhPRklOR0ZmR3YwcG5BT25WbmJrSXdRcy1VVzRZWE0?oc=5"
+        },
+        {
             "title": "Τρίτη ημέρα πτώσης στο Χρηματιστήριο -Στις 2.376,99 μονάδες ο Γενικός Δείκτης, με απώλειες 3,29% - iefimerida.gr",
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zYWdqS3gtVHQwbW5ObllhdlF4dEFRS1JRdnRmYTF4cFduLS1QekMwRTA4ZFhhUV9HM0dPUWd4SW45VEdMVVVoTjlsZG5YeVdueHFYT2VUQ2w3TFJkZkJUeEczRVhSc2NxNklxd1JsNTJWVng1RkgwanVzMVo?oc=5"
         },
         {
             "title": "«Πάγωσαν» οι συναλλαγές στο Χρηματιστήριο Αθηνών: Διακόπηκε η λειτουργία λόγω τεχνικού προβλήματος - Reader.gr",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ21HNHl2WnNOMEZKMVZ4azF3QUdDSkM5LV8teVRNaVlta3gyOTNycGhtUHprbVVMMGp5dHpXaXhLVEUwZWdVUzBFaGlVUFhNTDE0OEVNd3V1SE1HNENKR3Y5dEZSeVpjR0lwZUo3d0wyVlFWZC1wdlNIeUFmUmRUclNGMGcwWE9CT2sweEhObFJoa0hFdVdMdGhfUXBoc0tfZGRkY2xxRzZ2WnZjM2fSAbMBQVVfeXFMTm96YTVGZWJiaVBjQU9qUmJmS3FwVVJhMHEwR2VaMW5RR0l6Zzc1eENaWkpnYkpLd3Q5Nm1lQ0pCOFlhYU9nc2pidW50b2w0QzZSS2h1UVBLVGJ4RmZQQjgzdC1CM0RBMHlIWXNoUVI1clNOTW1zN2NPT0hjY3RQMEFQeXFpeDBXVWN5WnJDQUMtZmY5M1ZRM0tkUWVPbWZQdGhnZEJ1Tml1S001b3NSLUtVeWM?oc=5"
-        },
-        {
-            "title": "Χρηματιστήριο Αθηνών: Ισχυρό rebound μετά την τριήμερη πτώση – Επιστροφή πάνω από τις 2.400 μονάδες - Taxydromos",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa2dzWjg5YVJpVXZlQk8tNmFPeGFzZ09uZEhNYm9peVVzZ2hkQUc1SDE5RVZJb29SRXJ2T2h4VGJSUXRnWEwtaWptTklsMG1hSWZ0Q3NCSG9KTmdvdExkcnNHalB2cTdTZWlBTWdwcFpVbjdNV0JNbVRIMm95cWR6b3lTRUVxcS1RSVVHM0QxdVpTaVZNbVFEUlhvOEg5UFc4WDJmbE5hbzFKdDJXcW8tN01mVWVvYjB2c3ZpbElpelJhU05GQUo2bER3Rl9EU19uSUJvTGJIb2dIT0xV?oc=5"
         }
     ],
     "sotd_win_rate": {

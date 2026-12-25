@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-24 22:11",
+    "date": "2026-12-25 22:11",
     "market_name": "US Tech",
     "stocks": [
         {
@@ -9,8 +9,8 @@
             "change_pct": 0.95,
             "rsi": 49.8,
             "tech_tip": "HOLD",
-            "sentiment": "Bearish",
-            "sentiment_score": -0.36,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.05,
             "sparkline": [
                 326.57000732421875,
                 328.7300109863281,
@@ -23,7 +23,7 @@
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 38.49,
-            "dividend_yield": 33.0,
+            "dividend_yield": 31.0,
             "upcoming_event": null
         },
         {
@@ -33,8 +33,8 @@
             "change_pct": 1.4,
             "rsi": 56.6,
             "tech_tip": "HOLD",
-            "sentiment": "Bearish",
-            "sentiment_score": -0.31,
+            "sentiment": "Bullish",
+            "sentiment_score": 0.26,
             "sparkline": [
                 422.2900085449219,
                 439.20001220703125,
@@ -47,7 +47,7 @@
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 24.35,
-            "dividend_yield": 89.0,
+            "dividend_yield": 84.0,
             "upcoming_event": null
         },
         {
@@ -71,7 +71,7 @@
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 15.23,
-            "dividend_yield": 73.0,
+            "dividend_yield": 71.0,
             "upcoming_event": null
         },
         {
@@ -105,8 +105,8 @@
             "change_pct": 1.3,
             "rsi": 56.5,
             "tech_tip": "HOLD",
-            "sentiment": "Bearish",
-            "sentiment_score": -0.18,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.02,
             "sparkline": [
                 261.9599914550781,
                 275.2900085449219,
@@ -118,8 +118,8 @@
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
-            "pe_ratio": 14.92,
-            "dividend_yield": 32.0,
+            "pe_ratio": 15.1,
+            "dividend_yield": 30.0,
             "upcoming_event": null
         },
         {
@@ -130,7 +130,7 @@
             "rsi": 72.0,
             "tech_tip": "SELL",
             "sentiment": "Bullish",
-            "sentiment_score": 0.22,
+            "sentiment_score": 0.4,
             "sparkline": [
                 250.2899932861328,
                 259.42999267578125,
@@ -142,7 +142,7 @@
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
-            "pe_ratio": 22.2,
+            "pe_ratio": 22.17,
             "dividend_yield": 0,
             "upcoming_event": null
         },
@@ -153,8 +153,8 @@
             "change_pct": 0.91,
             "rsi": 78.5,
             "tech_tip": "SELL",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.26,
+            "sentiment": "Neutral",
+            "sentiment_score": -0.02,
             "sparkline": [
                 677.9099731445312,
                 703.7999877929688,
@@ -167,7 +167,7 @@
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 25.14,
-            "dividend_yield": 30.0,
+            "dividend_yield": 29.0,
             "upcoming_event": null
         },
         {
@@ -177,8 +177,8 @@
             "change_pct": -1.34,
             "rsi": 55.6,
             "tech_tip": "HOLD",
-            "sentiment": "Bullish",
-            "sentiment_score": 0.24,
+            "sentiment": "Neutral",
+            "sentiment_score": 0.11,
             "sparkline": [
                 454.45001220703125,
                 507.17999267578125,
@@ -202,7 +202,7 @@
             "rsi": 76.7,
             "tech_tip": "SELL",
             "sentiment": "Bearish",
-            "sentiment_score": -0.17,
+            "sentiment_score": -0.16,
             "sparkline": [
                 59.599998474121094,
                 60.47999954223633,
@@ -226,7 +226,7 @@
             "rsi": 47.3,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
-            "sentiment_score": 0.13,
+            "sentiment_score": -0.08,
             "sparkline": [
                 53.650001525878906,
                 58.59000015258789,
@@ -250,7 +250,7 @@
             "rsi": 75.8,
             "tech_tip": "SELL",
             "sentiment": "Neutral",
-            "sentiment_score": -0.12,
+            "sentiment_score": -0.06,
             "sparkline": [
                 182.9600067138672,
                 194.8000030517578,
@@ -274,7 +274,7 @@
             "rsi": 61.2,
             "tech_tip": "HOLD",
             "sentiment": "Bullish",
-            "sentiment_score": 0.55,
+            "sentiment_score": 0.4,
             "sparkline": [
                 23.040000915527344,
                 25.440000534057617,
@@ -322,7 +322,7 @@
             "rsi": 82.6,
             "tech_tip": "SELL",
             "sentiment": "Neutral",
-            "sentiment_score": -0.09,
+            "sentiment_score": -0.15,
             "sparkline": [
                 360.0158996582031,
                 388.33367919921875,
@@ -335,7 +335,7 @@
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 42.79,
-            "dividend_yield": 74.0,
+            "dividend_yield": 72.0,
             "upcoming_event": null
         },
         {
@@ -359,35 +359,35 @@
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 12.98,
-            "dividend_yield": 219.0,
+            "dividend_yield": 223.0,
             "upcoming_event": null
         }
     ],
     "sotd": "QCOM",
     "fear_greed": {
-        "score": 56,
+        "score": 57,
         "status": "Greed"
     },
     "market_news": [
-        {
-            "title": "Stock Market Extends Year-End Gains; Anthropic, Nvidia Lead Tech Rally As Nasdaq Retakes 50-Day Line - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUktPLUIzNmdnOW9oQzljRDVxN215NzY1TWc4Yl9oSDlKWU9BXzhRMzNJUFM2NFNWakJiWUNTMDcwamtSSGtTdVYxeVd0eXJqRTRmVXNKVVNtalFIaG1QaVZoUHBGNVpJbWtFWFpQa3JhOHJZU05PcHVyWnFHRGNUTEZYQmNrM0lvcmI3STc2blp0UW1aeHhsVUN0bmM3MU9IOHgyS1g3dzVicXRfdVk2S1FZX3lrQQ?oc=5"
-        },
         {
             "title": "U.S. Stocks Rise as AI Optimism Returns - WSJ",
             "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5"
         },
         {
-            "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+            "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWZfZDVQNUJRal8wb2wzbWFHSzN6dldXaEwyaExEcUJZenRWTURYd21MTmdIUkxTN0VLMmNyZlp6dk5UY2h1dVZBbnhaVXVzSUVhaXVxNGVjVG9ybnBRRVNROWhOOElfNktHSzkwME1Fb05tbk93Wm1kQWVmZUZLVHVzd0tUbWlOQVlwUHVrUUJDQkNwMUkxcE1n?oc=5"
         },
         {
-            "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHJOWFFiblRZb1ppQWxIaEYtcDcwQ1MtWVlyV01NcU53TnhzRWxRYjBYdkhFSjM5YjFEQ1FnQjM4cFZJeDdzQTNTam1pVkJDbDBaYzRYNVVpQWtMc1NUVlp3MU5GMTVkSDliM2JaMUlaMElyeHZSYUVwa2dadTFtc2pnYXBCVHpGcU5WdEFSRi1aNS1VY3VQVG9B?oc=5"
+            "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5"
         },
         {
-            "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5"
+            "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5"
+        },
+        {
+            "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5"
         }
     ],
     "sotd_win_rate": {
