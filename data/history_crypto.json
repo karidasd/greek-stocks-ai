@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-11-11",
-        "ticker": "NEAR-USD",
-        "price_at_pick": 3.558
-    },
-    {
         "date": "2026-11-12",
         "ticker": "SOL-USD",
         "price_at_pick": 81.23
@@ -148,5 +143,10 @@
         "date": "2026-12-25",
         "ticker": "NEAR-USD",
         "price_at_pick": 2.256
+    },
+    {
+        "date": "2026-12-29",
+        "ticker": "LTC-USD",
+        "price_at_pick": 39.757
     }
 ]
