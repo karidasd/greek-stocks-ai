@@ -1,13 +1,13 @@
 {
-    "date": "2026-12-31 22:51",
+    "date": "2027-01-01 22:53",
     "market_name": "Greek Stocks",
     "stocks": [
         {
             "ticker": "PPC.AT",
             "name": "ΔΕΗ",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 46.4,
+            "price": 23.02,
+            "change_pct": 2.31,
+            "rsi": 50.8,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -18,20 +18,20 @@
                 22.040000915527344,
                 22.34000015258789,
                 22.5,
-                NaN
+                23.020000457763672
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 17.84,
-            "dividend_yield": 267.0,
+            "dividend_yield": 261.0,
             "upcoming_event": null
         },
         {
             "ticker": "HTO.AT",
             "name": "ΟΤΕ",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 84.6,
+            "price": 20.8,
+            "change_pct": 1.66,
+            "rsi": 86.1,
             "tech_tip": "SELL",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -42,20 +42,20 @@
                 20.639999389648438,
                 20.68000030517578,
                 20.459999084472656,
-                NaN
+                20.799999237060547
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 13.25,
-            "dividend_yield": 441.0,
+            "dividend_yield": 434.0,
             "upcoming_event": null
         },
         {
             "ticker": "ETE.AT",
             "name": "Εθνική Τράπεζα",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 36.1,
+            "price": 15.675,
+            "change_pct": 0.29,
+            "rsi": 36.7,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -66,20 +66,20 @@
                 15.585000038146973,
                 15.800000190734863,
                 15.630000114440918,
-                NaN
+                15.675000190734863
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 12.25,
-            "dividend_yield": 355.0,
+            "dividend_yield": 354.0,
             "upcoming_event": null
         },
         {
             "ticker": "EUROB.AT",
             "name": "Eurobank",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 42.0,
+            "price": 4.7,
+            "change_pct": -0.66,
+            "rsi": 41.0,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -90,20 +90,20 @@
                 4.677999973297119,
                 4.699999809265137,
                 4.730999946594238,
-                NaN
+                4.699999809265137
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 11.75,
-            "dividend_yield": 279.0,
+            "dividend_yield": 280.0,
             "upcoming_event": null
         },
         {
             "ticker": "ALPHA.AT",
             "name": "Alpha Bank",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 43.7,
+            "price": 4.216,
+            "change_pct": -0.8,
+            "rsi": 42.6,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -114,20 +114,20 @@
                 4.229000091552734,
                 4.289000034332275,
                 4.25,
-                NaN
+                4.216000080108643
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 10.54,
-            "dividend_yield": 285.0,
+            "dividend_yield": 288.0,
             "upcoming_event": null
         },
         {
             "ticker": "TPEIR.AT",
             "name": "Τράπεζα Πειραιώς",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 39.9,
+            "price": 9.03,
+            "change_pct": -1.31,
+            "rsi": 37.9,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -138,20 +138,20 @@
                 9.145999908447266,
                 9.236000061035156,
                 9.149999618530273,
-                NaN
+                9.029999732971191
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 10.26,
-            "dividend_yield": 546.0,
+            "dividend_yield": 554.0,
             "upcoming_event": null
         },
         {
             "ticker": "MOH.AT",
             "name": "Motor Oil",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 44.5,
+            "price": 53.95,
+            "change_pct": 1.51,
+            "rsi": 47.1,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -162,20 +162,20 @@
                 51.400001525878906,
                 53.29999923706055,
                 53.150001525878906,
-                NaN
+                53.95000076293945
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 3.71,
-            "dividend_yield": 374.0,
+            "dividend_yield": 369.0,
             "upcoming_event": null
         },
         {
             "ticker": "ELPE.AT",
             "name": "HelleniQ Energy",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 46.6,
+            "price": 17.15,
+            "change_pct": -0.98,
+            "rsi": 45.3,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -186,20 +186,20 @@
                 16.90999984741211,
                 17.780000686645508,
                 17.31999969482422,
-                NaN
+                17.149999618530273
             ],
             "volume_breakout": false,
             "pattern": "Bullish Trend",
             "pe_ratio": 3.14,
-            "dividend_yield": 463.0,
-            "upcoming_event": "Αποκοπή Μερίσματος σε 17 μέρες"
+            "dividend_yield": 467.0,
+            "upcoming_event": "Αποκοπή Μερίσματος σε 16 μέρες"
         },
         {
             "ticker": "GEKTERNA.AT",
             "name": "ΓΕΚ ΤΕΡΝΑ",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 37.3,
+            "price": 42.6,
+            "change_pct": 0.95,
+            "rsi": 39.6,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -210,20 +210,20 @@
                 40.84000015258789,
                 40.900001525878906,
                 42.20000076293945,
-                NaN
+                42.599998474121094
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 27.66,
-            "dividend_yield": 97.0,
+            "dividend_yield": 96.0,
             "upcoming_event": null
         },
         {
             "ticker": "TITC.AT",
             "name": "ΤΙΤΑΝ",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 33.8,
+            "price": 41.2,
+            "change_pct": 0.24,
+            "rsi": 34.5,
             "tech_tip": "BUY",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -234,20 +234,20 @@
                 40.97999954223633,
                 41.099998474121094,
                 41.099998474121094,
-                NaN
+                41.20000076293945
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 9.26,
-            "dividend_yield": 268.0,
+            "dividend_yield": 267.0,
             "upcoming_event": null
         },
         {
             "ticker": "CENER.AT",
             "name": "Cenergy",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 54.3,
+            "price": 21.96,
+            "change_pct": 0.83,
+            "rsi": 55.5,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -258,20 +258,20 @@
                 22.040000915527344,
                 22.1200008392334,
                 21.780000686645508,
-                NaN
+                21.959999084472656
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
             "pe_ratio": 19.78,
-            "dividend_yield": 119.0,
+            "dividend_yield": 118.0,
             "upcoming_event": null
         },
         {
             "ticker": "VIO.AT",
             "name": "Viohalco",
-            "price": NaN,
-            "change_pct": NaN,
-            "rsi": 47.1,
+            "price": 13.94,
+            "change_pct": 0.29,
+            "rsi": 47.7,
             "tech_tip": "HOLD",
             "sentiment": "Neutral",
             "sentiment_score": 0.0,
@@ -282,7 +282,7 @@
                 13.800000190734863,
                 14.0,
                 13.899999618530273,
-                NaN
+                13.9399995803833
             ],
             "volume_breakout": false,
             "pattern": "Bearish Trend",
@@ -293,10 +293,14 @@
     ],
     "sotd": "ETE.AT",
     "fear_greed": {
-        "score": 48,
+        "score": 49,
         "status": "Neutral"
     },
     "market_news": [
+        {
+            "title": "Χρηματιστήριο Αθηνών: Οριακά κέρδη στην προτελευταία συνεδρίαση του 2026, πάνω από τις 2.520 μονάδες - Voria",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGNIWlhmLTdoQlpuRUFTY01RTlU3UXMydjlkNk5WT04xQTZSVmJ6WVlreGJXNW9zRkVZSTRmLUZnanRyN3U3Q1hxVWFtZ2ZQSXlGSHMzcUpPeHp1OVZyR1NINVQtelROYjlYVTQwZTMtR3N0ajl0V2xBdExmTVpLTWFoelhmMHpqUHpQcmxIVkNNLWtiSzZJS0lhM3BSMWpZOG1WcHBYNWZOcm96MG1Bcy13ZXlKM3lqUW5Z?oc=5"
+        },
         {
             "title": "Χρηματιστήριο Αθηνών: Διατήρησε τα κέρδη πάνω από τις 2.520 μονάδες - Taxydromos",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXdCOVNpUVVtZWdTWEJ5cks1MzQ0Z1JnLXA3ZDFiRFpaR1pEaHByN2VyMVRoUXdaRHBUM1NzaFMxcDd6UVpvMHNPSjhxdWFBQ3VHMjVCdm52MHppcDdRb2VvWlByb2FkZllNQ1FaT3RsQWV5SXo3SVVLUXhQN3hDMmJ0RE1Mb3hvOUZaN29OR2NVb0dwajVoSkpZN25ZU2tXcVNXdWUxTWp4QVEyN1dYNldlYw?oc=5"
@@ -306,20 +310,16 @@
             "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1VKMlZwRzg3Zkd1WjZKTTlSR1B0dFBLOXNfa2hmS3NEQTFUdzlQQUdqa084U3JkUzFia2RaY2FwMlAtTnV3SElMM2FxR204UUJFN0w4NUtnZlBhYmNsVjZMMnZhRm1pRkd3WkZyeGJld1RiMFNySkN4ZmZxdmdTZkEyUWdQMVBDU25vdEZ0eldQSy1yejNHR3FNaFcxWDIyNFFVd2Q2ZmxNdjQyMVRUVWFIUFZXdnN4RzVmMTlENmFlQ3RfUmJrUThjZE1EZkpRU0JJZ2xZSTZJS19YNGtqLUJyRFNSZw?oc=5"
         },
         {
-            "title": "Χρηματιστήριο Αθηνών: Με άνοδο έκλεισε η συνεδρίαση παρά τις γεωπολιτικές εντάσεις και τις διακυμάνσεις - Taxydromos",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82SjJJTk1PWmxkMEc2LTZaZUlBekkyYXpuTTFJNU01bFNSUUt1N0hwQjV0cUVLTmFVRjVyT1JtZzlaRWFxeFFtbGZESmNiV0NsU3l4dkROejZ6NVV0RURjYWZn?oc=5"
+            "title": "«Πάγωσαν» οι συναλλαγές στο Χρηματιστήριο Αθηνών: Διακόπηκε η λειτουργία λόγω τεχνικού προβλήματος - Reader.gr",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ21HNHl2WnNOMEZKMVZ4azF3QUdDSkM5LV8teVRNaVlta3gyOTNycGhtUHprbVVMMGp5dHpXaXhLVEUwZWdVUzBFaGlVUFhNTDE0OEVNd3V1SE1HNENKR3Y5dEZSeVpjR0lwZUo3d0wyVlFWZC1wdlNIeUFmUmRUclNGMGcwWE9CT2sweEhObFJoa0hFdVdMdGhfUXBoc0tfZGRkY2xxRzZ2WnZjM2fSAbMBQVVfeXFMTm96YTVGZWJiaVBjQU9qUmJmS3FwVVJhMHEwR2VaMW5RR0l6Zzc1eENaWkpnYkpLd3Q5Nm1lQ0pCOFlhYU9nc2pidW50b2w0QzZSS2h1UVBLVGJ4RmZQQjgzdC1CM0RBMHlIWXNoUVI1clNOTW1zN2NPT0hjY3RQMEFQeXFpeDBXVWN5WnJDQUMtZmY5M1ZRM0tkUWVPbWZQdGhnZEJ1Tml1S001b3NSLUtVeWM?oc=5"
         },
         {
             "title": "Τρίτη ημέρα πτώσης στο Χρηματιστήριο -Στις 2.376,99 μονάδες ο Γενικός Δείκτης, με απώλειες 3,29% - iefimerida.gr",
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zYWdqS3gtVHQwbW5ObllhdlF4dEFRS1JRdnRmYTF4cFduLS1QekMwRTA4ZFhhUV9HM0dPUWd4SW45VEdMVVVoTjlsZG5YeVdueHFYT2VUQ2w3TFJkZkJUeEczRVhSc2NxNklxd1JsNTJWVng1RkgwanVzMVo?oc=5"
-        },
-        {
-            "title": "Άλμα 1,19% στο Χρηματιστήριο Αθηνών: Πάνω από τις 2.429 μονάδες ο Γενικός Δείκτης - Voria",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVUwYmZxY05EeWhtTDBXdExOR2dXSHRLQjA5djBOMjNPVU9LT29WX0s3aWl1OWo4UHVMR0VsY3d6WVhqTFZSYThYQ2wzSEZnb1ZhZzNKdUxoWTlWNFNib2JvcWpBcFZ0OU1Pdzlab05wX1NEYVN1M3VDWTI3dVlDMU43OHRtX2xmMEg4LVRVYlliTkJxM21CTWxOLV84bWl2Y2c4c0hESUJEdzQ?oc=5"
         }
     ],
     "sotd_win_rate": {
-        "rate": 0.0,
+        "rate": 20.0,
         "total": 30
     }
 }

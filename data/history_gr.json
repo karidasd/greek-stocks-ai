@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-11-17",
-        "ticker": "MOH.AT",
-        "price_at_pick": NaN
-    },
-    {
         "date": "2026-11-18",
         "ticker": "MOH.AT",
         "price_at_pick": NaN
@@ -148,5 +143,10 @@
         "date": "2026-12-31",
         "ticker": "ETE.AT",
         "price_at_pick": NaN
+    },
+    {
+        "date": "2027-01-01",
+        "ticker": "ETE.AT",
+        "price_at_pick": 15.675
     }
 ]
